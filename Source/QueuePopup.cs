@@ -21,7 +21,7 @@ public static class QueueState
 }
 
 // Add a queue twin next to every right-click option
-[HarmonyPatch(typeof(FloatMenuMakerMap), nameof(FloatMenuMakerMap.ChoicesAtFor))]
+[HarmonyPatch(typeof(FloatMenuMakerMap), nameof(FloatMenuMakerMap.GetOptions))]
 public static class Choices_Patch
 {
     static void Postfix(ref List<FloatMenuOption> __result)
